@@ -28,7 +28,6 @@ I am deeply interested in the startup ecosystem and passionate about zero-to-one
 ### 🚀 What I'm About
 - 💻 **Engineering:** I enjoy solving complex architectural problems, working with relational databases, and building asynchronous APIs.
 - 💡 **Startups:** I am highly interested in the startup space, rapid prototyping, and translating business needs into resilient technical solutions.
-- ☁️ **Cloud:** Currently expanding my cloud infrastructure knowledge and preparing for the **Google Associate Cloud Engineer (ACE)** certification.
 - 🤝 **Community:** Co-leading GDG UniWA, organizing technical workshops, and connecting with the global developer ecosystem.
 
 
