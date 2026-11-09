@@ -34,6 +34,9 @@ I am deeply interested in the startup ecosystem and passionate about zero-to-one
 ### 📌 Featured Work
 - **[SF Radar](https://github.com/alexkoukos/sf-radar):** A decoupled San Francisco tech event aggregator powered by a Java batch ingestion pipeline, Postgres (Supabase), and Next.js. 
 
+### 📄 Research
+- **[Security and Safe Orchestration in Agentic AI Systems](papers/security-and-safe-orchestration-in-agentic-ai-systems.pdf)** (co-author, manuscript in preparation): A systematic literature review of 24 primary studies (2020–2026) on securing multi-agent LLM systems, covering prompt injection, eBPF runtime monitoring, Firecracker microVM isolation, Zero-Trust, and MCP supply-chain risk.
+
 ### 📬 Let's Connect
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandros-koukos-952a42344/)
 
