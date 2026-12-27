@@ -31,6 +31,9 @@ I am deeply interested in the startup ecosystem and passionate about zero-to-one
 - 🤝 **Community:** Co-leading GDG UniWA, organizing technical workshops, and connecting with the global developer ecosystem.
 
 
+### 🏆 Achievements
+- **1st Place, GenAI Summit Hackathon 2026 (€5,000 team prize):** Co-built Otty, a platform that turns business websites into structured, verified data so AI agents can answer questions and manage orders according to business rules. Built during a 36-hour hackathon with 128 participants. [Press coverage](https://allaboutshipping.co.uk/2026/11/30/5th-genai-summit-ai-agents-are-ready-are-businesses/).
+
 ### 📌 Featured Work
 - **[SF Radar](https://github.com/alexkoukos/sf-radar):** A decoupled San Francisco tech event aggregator powered by a Java batch ingestion pipeline, Postgres (Supabase), and Next.js. 
 
